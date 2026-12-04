@@ -1,0 +1,7 @@
+app/settings.json
+downloads/
+screenshots/
+*.png
+!docs/preview.png
+*.lnk
+ui.xml
